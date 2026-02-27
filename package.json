@@ -9,5 +9,17 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.18.2"
-  }
+  },
+  "description": "Backend desarrollado en **Node.js + Express** que implementa un CRUD de estudiantes utilizando un archivo JSON como almacenamiento.",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoelR19/ChDeploy.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JoelR19/ChDeploy/issues"
+  },
+  "homepage": "https://github.com/JoelR19/ChDeploy#readme"
 }
